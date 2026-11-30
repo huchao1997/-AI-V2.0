@@ -1,5 +1,5 @@
-# 智能AI客服V2.0-AI-V2.0
-基于 Python、DeepSeek 和 Streamlit 开发的 AQwen3 :4B · 本地Ollama · 云端模型API费用
+# 智能AI客服V2.0-AI-V2.0本地大模型
+基于 Python、 和 Streamlit 开发的 AQwen3 :4B · 本地Ollama · 云端模型API费用
 Qwen3:4B本地模型	✅
 Web网页聊天	✅
 AI流式实时回复	✅
